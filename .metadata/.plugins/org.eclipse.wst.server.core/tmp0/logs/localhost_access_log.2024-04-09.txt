@@ -1,0 +1,15 @@
+127.0.0.1 - - [09/Apr/2024:22:17:24 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:17:25 +0530] "GET /ServletPractice/servlet/ServletPracticePrograms.FirstServlet HTTP/1.1" 404 819
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:17:25 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [09/Apr/2024:22:22:54 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:22:55 +0530] "GET /ServletPractice/FirstServlet HTTP/1.1" 200 49
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:22:55 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [09/Apr/2024:22:23:32 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:23:41 +0530] "GET /ServletPractice/FirstServlet HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:23:41 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [09/Apr/2024:22:34:38 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:34:39 +0530] "GET /ServletPractice/FirstServlet HTTP/1.1" 200 49
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:34:39 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [09/Apr/2024:22:35:08 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:35:08 +0530] "GET /ServletPractice/FirstServlet HTTP/1.1" 200 58
+0:0:0:0:0:0:0:1 - - [09/Apr/2024:22:35:09 +0530] "GET /favicon.ico HTTP/1.1" 404 762

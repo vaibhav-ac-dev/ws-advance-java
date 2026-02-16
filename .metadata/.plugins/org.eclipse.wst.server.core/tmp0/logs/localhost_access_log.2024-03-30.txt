@@ -1,0 +1,6 @@
+127.0.0.1 - - [30/Mar/2024:19:26:42 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [30/Mar/2024:19:26:43 +0530] "GET /PracticeProjectContent/RegistrationForm.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [30/Mar/2024:19:26:43 +0530] "GET /PracticeProjectContent/RegistrationForm.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [30/Mar/2024:19:26:43 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [30/Mar/2024:19:28:46 +0530] "GET /PracticeProjectContent/RegistrationForm.html HTTP/1.1" 200 1349
+0:0:0:0:0:0:0:1 - - [30/Mar/2024:19:29:38 +0530] "GET /PracticeProjectContent/RegistrationForm?name=Vaibhav+Shejol&email=vaibhavshejol9%40gmail.com&contact=7498260558&address=Malshemba&gender=male&register=Register+here HTTP/1.1" 404 794

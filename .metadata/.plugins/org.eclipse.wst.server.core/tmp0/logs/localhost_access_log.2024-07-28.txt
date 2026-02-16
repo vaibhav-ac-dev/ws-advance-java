@@ -1,0 +1,14 @@
+127.0.0.1 - - [28/Jul/2024:09:06:32 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/ HTTP/1.1" 200 23685
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/car-logo.jpg HTTP/1.1" 200 86816
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/bg-light.jpg HTTP/1.1" 200 280022
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/Homepag.css HTTP/1.1" 200 12575
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/blackcar@.jpg HTTP/1.1" 200 6316
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/about@.jpg HTTP/1.1" 200 33397
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/oil2.jpeg HTTP/1.1" 200 7832
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/tyre%20instalation.jpeg HTTP/1.1" 200 5577
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/Air-conditioning.png HTTP/1.1" 200 287884
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/Sam1.jpg HTTP/1.1" 200 21309
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/devid.avif HTTP/1.1" 200 49366
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:35 +0530] "GET /Garage_Management/imge/alisa1.jpg HTTP/1.1" 200 48514
+0:0:0:0:0:0:0:1 - - [28/Jul/2024:09:06:36 +0530] "GET /favicon.ico HTTP/1.1" 404 762

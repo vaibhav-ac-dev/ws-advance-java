@@ -1,0 +1,5 @@
+127.0.0.1 - - [16/Mar/2024:23:53:28 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [16/Mar/2024:23:53:28 +0530] "GET /Calculator/Calculator.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [16/Mar/2024:23:53:29 +0530] "GET /Calculator/Calculator.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [16/Mar/2024:23:53:29 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [16/Mar/2024:23:53:55 +0530] "GET /Calculator/ClientApp?First=7832&Ops=%2B&Second=1234 HTTP/1.1" 200 46

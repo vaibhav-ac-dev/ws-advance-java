@@ -1,0 +1,17 @@
+INDEX VERSION 1.134+D:\aDVANCE_JAVA\.metadata\.plugins\org.eclipse.jdt.core
+694667806.index
+777026221.index
+3364740603.index
+645005902.index
+3151752697.index
+3177383050.index
+2441938283.index
+4237223856.index
+718651199.index
+1863990210.index
+2098275592.index
+2700668332.index
+2800738336.index
+4210861303.index
+3063358698.index
+1865797976.index

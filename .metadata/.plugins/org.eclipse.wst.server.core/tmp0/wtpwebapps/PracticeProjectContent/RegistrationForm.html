@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Registration Form</title>
+<link rel="stylesheet" href="RegistrationForm.css">
+</head>
+<body>
+<form name="RegistrationForm" action="RegistrationForm" method="get">
+	<center>
+		<div class="registration-box">
+			<div class="input-box">
+				<input type="text" name="name" value="" placeholder="Enter Name">
+				<input type="text" name="email" value="" placeholder="Enter Email">
+			</div>
+			<div class="input-box">
+				<input type="text" name="contact" value="" placeholder="Enter contact">
+				<input type="text" name="address" value="" placeholder="Enter Address">
+			</div>
+			<div class="input-box">
+				<select style="text-align-last: center;">
+					<option value="" disabled selected>Qualification</option>
+					<option value="BE">BE</option>
+					<option value="BSC">BSC</option>
+					<option value="BCOM">BCOM</option>
+				</select>
+				<div class="gen-button">
+					<label><input type="radio" name="gender" value="male" class="gen-button">Male</label>
+					<label><input type="radio" name="gender" value="female" class="gen-button">Female</label>
+				</div>
+			</div>
+			<div class="input-box">
+				<input type="submit" style="text-align-last: center;" name="register" value="Register here">
+			</div>
+		</div>
+	</center>
+</form>
+</body>
+</html>

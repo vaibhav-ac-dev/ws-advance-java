@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;Calculator/src/main/webapp/Add.html&apos; to &apos;Calculator.html&apos;" description="Rename resource &apos;Add.html&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/Add.html" name="Calculator.html" stamp="1710482361720" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;Calculator/src/main/webapp/Addition.css&apos; to &apos;Calculator.css&apos;" description="Rename resource &apos;Addition.css&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/Addition.css" name="Calculator.css" stamp="1710482375734" updateReferences="true"/>
+</session>
